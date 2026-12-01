@@ -1,0 +1,37 @@
+import '../models/game.dart';
+String _steam(int appId) =>
+    'https://cdn.cloudflare.steamstatic.com/steam/apps/$appId/header.jpg';
+
+final List<Game> dummyGames = [
+  Game(id: 1, title: 'Persona 5 Royal', genre: 'RPG', developer: 'Atlus', price: 599000, discount: 30, rating: 4.9, imageUrl: _steam(1687950)),
+  Game(id: 2, title: 'Devil May Cry 5', genre: 'Action', developer: 'Capcom', price: 329000, discount: 70, rating: 4.8, imageUrl: _steam(601150)),
+  Game(id: 3, title: 'Resident Evil 4', genre: 'Horror', developer: 'Capcom', price: 649000, discount: 40, rating: 4.8, imageUrl: _steam(2050650)),
+  Game(id: 4, title: 'Clair Obscur: Expedition 33', genre: 'RPG', developer: 'Sandfall Interactive', price: 825000, discount: 20, rating: 4.9, imageUrl: _steam(1903340)),
+  Game(id: 5, title: 'The Sims 4', genre: 'Simulation', developer: 'Maxis', price: 0, discount: 0, rating: 4.0, imageUrl: _steam(1222670)),
+  Game(id: 6, title: 'Call of Duty', genre: 'Shooter', developer: 'Activision', price: 999000, discount: 25, rating: 3.9, imageUrl: _steam(1938090)),
+  Game(id: 7, title: 'Forza Horizon 5', genre: 'Racing', developer: 'Playground Games', price: 699000, discount: 35, rating: 4.6, imageUrl: _steam(1551360)),
+  Game(id: 8, title: 'Terraria', genre: 'Adventure', developer: 'Re-Logic', price: 79000, discount: 0, rating: 4.9, imageUrl: _steam(105600)),
+  Game(id: 9, title: 'Stardew Valley', genre: 'Simulation', developer: 'ConcernedApe', price: 125000, discount: 0, rating: 4.9, imageUrl: _steam(413150)),
+  Game(id: 10, title: 'Counter-Strike 2', genre: 'Shooter', developer: 'Valve', price: 0, discount: 0, rating: 4.4, imageUrl: _steam(730)),
+  Game(id: 11, title: 'Overwatch 2', genre: 'Shooter', developer: 'Blizzard Entertainment', price: 0, discount: 0, rating: 3.7, imageUrl: _steam(2357570)),
+  Game(id: 12, title: 'Grand Theft Auto V', genre: 'Action', developer: 'Rockstar Games', price: 299000, discount: 50, rating: 4.7, imageUrl: _steam(271590)),
+  Game(id: 13, title: 'Little Nightmares', genre: 'Horror', developer: 'Tarsier Studios', price: 189000, discount: 60, rating: 4.7, imageUrl: _steam(424840)),
+  Game(id: 14, title: 'Limbo', genre: 'Adventure', developer: 'Playdead', price: 89000, discount: 0, rating: 4.7, imageUrl: _steam(48000)),
+  Game(id: 15, title: 'Hollow Knight', genre: 'Action', developer: 'Team Cherry', price: 149000, discount: 0, rating: 4.9, imageUrl: _steam(367520)),
+  Game(id: 16, title: 'Wavetale', genre: 'Adventure', developer: 'Thunderful', price: 489000, discount: 55, rating: 4.4, imageUrl: _steam(1823930)),
+  Game(id: 17, title: 'Supermarket Together', genre: 'Co-op', developer: 'DeadDevsTellNoLies', price: 0, discount: 0, rating: 4.7, imageUrl: _steam(2709570)),
+  Game(id: 18, title: 'Pico Park', genre: 'Co-op', developer: 'TECOPARK', price: 99000, discount: 0, rating: 4.6, imageUrl: _steam(1509960)),
+  Game(id: 19, title: 'Tekken 8', genre: 'Fighting', developer: 'Bandai Namco', price: 799000, discount: 45, rating: 4.3, imageUrl: _steam(1778820)),
+  Game(id: 20, title: 'Street Fighter 6', genre: 'Fighting', developer: 'Capcom', price: 699000, discount: 30, rating: 4.6, imageUrl: _steam(1364780)),
+  Game(id: 21, title: 'Battlefield 6', genre: 'Shooter', developer: 'Battlefield Studios', price: 999000, discount: 20, rating: 4.2, imageUrl: _steam(2807960)),
+  Game(id: 22, title: 'Left 4 Dead 2', genre: 'Shooter', developer: 'Valve', price: 119000, discount: 75, rating: 4.8, imageUrl: _steam(550)),
+  Game(id: 23, title: 'The Forest', genre: 'Horror', developer: 'Endnight Games', price: 149000, discount: 50, rating: 4.7, imageUrl: _steam(242760)),
+  Game(id: 24, title: 'World War Z', genre: 'Shooter', developer: 'Saber Interactive', price: 479000, discount: 63, rating: 4.4, imageUrl: _steam(699130)),
+  Game(id: 25, title: 'The Last of Us Part I', genre: 'Action', developer: 'Naughty Dog', price: 799000, discount: 35, rating: 4.5, imageUrl: _steam(1888930)),
+  Game(id: 26, title: 'Genshin Impact', genre: 'RPG', developer: 'HoYoverse', price: 0, discount: 0, rating: 4.3, imageUrl: ''),
+  Game(id: 27, title: 'Zenless Zone Zero', genre: 'Action', developer: 'HoYoverse', price: 0, discount: 0, rating: 4.4, imageUrl: ''),
+  Game(id: 28, title: 'Wuthering Waves', genre: 'RPG', developer: 'Kuro Games', price: 0, discount: 0, rating: 4.3, imageUrl: ''),
+  Game(id: 29, title: 'PUBG: Battlegrounds', genre: 'Shooter', developer: 'KRAFTON', price: 0, discount: 0, rating: 3.9, imageUrl: _steam(578080)),
+  Game(id: 30, title: 'Dota 2', genre: 'Strategy', developer: 'Valve', price: 0, discount: 0, rating: 4.3, imageUrl: _steam(570)),
+  Game(id: 31, title: 'Warhammer 40,000: Space Marine 2', genre: 'Action', developer: 'Saber Interactive', price: 799000, discount: 40, rating: 4.6, imageUrl: _steam(2183900)),
+];
