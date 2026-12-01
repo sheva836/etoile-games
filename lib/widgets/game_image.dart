@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../theme/app_theme.dart';
 
-/// Cover game. Kalau url kosong atau gagal dimuat, tampil placeholder judul.
 class GameImage extends StatelessWidget {
   final String url;
   final String title;
