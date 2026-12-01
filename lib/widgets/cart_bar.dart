@@ -5,7 +5,6 @@ import '../providers/store_provider.dart';
 import '../theme/app_theme.dart';
 import '../utils_format.dart';
 
-/// Bar ringkasan keranjang di bawah layar. Muncul hanya kalau keranjang terisi.
 class CartBar extends StatelessWidget {
   const CartBar({super.key});
 
