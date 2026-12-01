@@ -7,11 +7,10 @@ class AppColors {
   static const line = Color(0xFF2A2E36);
   static const cream = Color(0xFFEDE6D8);
   static const muted = Color(0xFF8D8A84);
-  static const accent = Color(0xFFC8452D); // satu-satunya warna aksen
+  static const accent = Color(0xFFC8452D);
 }
 
 class AppText {
-  // Serif hanya untuk judul besar, nama toko, dan harga.
   static TextStyle serif({
     double size = 16,
     FontWeight weight = FontWeight.w600,
